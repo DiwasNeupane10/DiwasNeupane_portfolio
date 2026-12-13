@@ -160,25 +160,23 @@ export class ProjectsSection {
   selector: 'app-achievements',
   imports: [FadeDirective],
   template: `
-  <section class="achievements" id="achievements">
-    <div class="achievement-heading" [appFade]="0">
-      <p class="section-kicker">Recognition</p>
-      <h2 class="big hg">Achievements</h2>
-    </div>
-    <div class="achievement-grid">
+  <section class="svc" id="achievements">
+    <h2 class="big" [appFade]="0">Achievements</h2>
+    <div class="list">
       @for (item of items; track item.title) {
-        <article class="achievement-item" [appFade]="$index * 0.08">
+        <div class="it" [appFade]="$index * 0.1">
+          <span class="num">{{ pad($index) }}</span>
           <div>
             <h3>{{ item.title }}</h3>
-            <p class="achievement-org">{{ item.org }}</p>
-            <p class="achievement-detail">{{ item.detail }}</p>
+            <p>{{ item.org }} — {{ item.detail }}</p>
           </div>
-        </article>
+        </div>
       }
     </div>
   </section>`,
 })
 export class AchievementsSection {
+  pad = pad;
   items = [
     { title: 'Player of the Tournament 2025', org: 'CSIT Association of Nepal', detail: 'Futsal, top individual award at the annual tournament.' },
     { title: 'Runner-Up: Csitians Goalfest 2024', org: 'CSIT Association of Nepal', detail: 'Competed against teams from CS colleges across Nepal.' },
