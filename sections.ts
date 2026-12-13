@@ -83,7 +83,7 @@ export class AboutSection { about = ABOUT; }
   <section class="exp" id="experience">
     <h2 class="big hg" [appFade]="0">Experience</h2>
     <div class="experience-list">
-      @for (experience of experiences; track experience.company) {
+      @for (experience of experiences; track $index) {
         <article class="experience-entry" [appFade]="$index * 0.12">
           <div class="experience-meta">
             <p class="experience-period">{{ experience.period }}</p>

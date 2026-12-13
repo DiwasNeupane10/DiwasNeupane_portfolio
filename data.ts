@@ -10,8 +10,21 @@ export const SERVICES = [
 export const EXPERIENCES = [
   {
     company: 'Verisk',
-    title: 'Developer + QA Engineer',
-    period: 'July 2026 — Current',
+    title: 'Associate Software Engineer',
+    period: 'December 2026 — Current',
+    location: 'Lalitpur, Nepal',
+    items: [
+      'Develop frontend applications and reusable components using Angular.',
+      'Build and maintain backend REST APIs with Python and FastAPI.',
+      'Work with Amazon Aurora PostgreSQL for database queries, and application integration.',
+      'Collaborate with engineering teams to deliver reliable, maintainable software features on AWS.'
+    ],
+    chips: ['Angular', 'Python', 'FastAPI', 'AWS', 'Amazon Aurora PostgreSQL']
+  },
+  {
+    company: 'Verisk',
+    title: 'Developer + QA Engineer Intern',
+    period: 'July 2026 — November 2026',
     location: 'Lalitpur, Nepal',
     items: [
       'Developed and maintained backend services and RESTful APIs using Python and FastAPI.',
