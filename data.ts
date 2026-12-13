@@ -17,7 +17,7 @@ export const EXPERIENCES = [
       'Develop frontend applications and reusable components using Angular.',
       'Build and maintain backend REST APIs with Python and FastAPI.',
       'Work with Amazon Aurora PostgreSQL for database queries, and application integration.',
-      'Collaborate with engineering teams to deliver reliable, maintainable software features on AWS.'
+      'Collaborate with engineering teams to deliver reliable, maintainable software features.'
     ],
     chips: ['Angular', 'Python', 'FastAPI', 'AWS', 'Amazon Aurora PostgreSQL']
   },
